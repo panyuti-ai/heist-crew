@@ -36,6 +36,7 @@ Models are currently bad at judging their own work within the same session. Most
 - Measure whenever you can (for example, page load time). When it's hard to measure, still design an evaluation that does not live in the same session.
 - This plugin ships an `outside-judge` agent for exactly this. It runs in its own context, sees only the goal, the success criteria, and the output, runs whatever checks it can, and never edits the work. Send it the finished result instead of judging it yourself. A real measurement still beats its opinion; use both when you can.
 - Before spawning it, ask the user which model the judge should use: the same model as this conversation (the default), or a different one such as Opus, Sonnet, or Haiku for a second opinion. Pass their choice as the subagent's model, and omit the override for the default. Don't ask again if they already chose for this task. If the judge fails to start on the chosen model, report the error to the user and stop.
+- Write the success criteria before starting, and check them for gaps by asking what an expert would check that the list leaves out. Keep them word for word the same in every judging round. The judge reports "Missing criteria" separately; ask the user before adding any, mark added ones `[new]`, and report original and `[new]` scores separately so rounds stay comparable. When the original criteria pass and nothing new is added, stop.
 
 ## Output
 ```

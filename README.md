@@ -57,7 +57,11 @@ Reviews an AI product or startup idea: is it patching something today's models c
 
 Models are bad at judging their own work in the same session. `outside-judge` is a subagent with its own context: it receives only the goal, the success criteria, and the finished output, never the reasoning that produced it. It runs whatever checks it can (tests, builds, timings, counts), judges each criterion with evidence, lists the gaps, and returns a verdict and a score. It can read files and run commands, but it never edits the work.
 
-`think-bigger` and `depth` send their finished results to it automatically. Before they do, they ask which model the judge should run on: the same model as your conversation (the default), or a different one such as Opus, Sonnet, or Haiku for a second opinion that doesn't share the working model's blind spots. You can also call it yourself, for example: "Use the outside-judge agent to grade this against the goal: the landing page loads in under 1 second on mobile."
+`think-bigger` and `depth` send their finished results to it automatically. Before they do, they ask which model the judge should run on: the same model as your conversation (the default), or a different one such as Opus, Sonnet, or Haiku for a second opinion that doesn't share the working model's blind spots.
+
+Across rounds, the success criteria stay fixed, so scores are comparable and "done" means the agreed criteria pass. The criteria are checked for gaps before the first round, and every round the judge also lists "missing criteria" it thinks matter. Nothing important is hidden, but nothing is added without your say: anything you add is marked new and scored separately ("original criteria: 8/10, up from 6; new criteria: 4/10").
+
+You can also call it yourself, for example: "Use the outside-judge agent to grade this against the goal: the landing page loads in under 1 second on mobile."
 
 ## Install
 
