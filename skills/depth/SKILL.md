@@ -34,6 +34,7 @@ Inflate your real goal until it's unreasonable. The page loads in 10 seconds and
 Models are currently bad at judging their own work within the same session. Most techniques above depend on knowing whether you're heading in the right direction, so:
 - Before starting, set up an outside judge: a measurable metric, automated tests, baseline data, or a review from a separate, independent session.
 - Measure whenever you can (for example, page load time). When it's hard to measure, still design an evaluation that does not live in the same session.
+- This plugin ships an `outside-judge` agent for exactly this. It runs in its own context, sees only the goal, the success criteria, and the output, runs whatever checks it can, and never edits the work. Send it the finished result instead of judging it yourself. A real measurement still beats its opinion; use both when you can.
 
 ## Output
 ```
@@ -43,4 +44,4 @@ New knowledge to look for: <question + data sources>
 Unreasonable goal: <original goal → inflated goal>
 Outside judge: <how it measures; who or what runs it>
 ```
-Then execute accordingly, and include the outside judge's numbers when reporting results.
+Then execute accordingly, send the result to the `outside-judge` agent, and include its verdict and numbers when reporting results.

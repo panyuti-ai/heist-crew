@@ -42,6 +42,14 @@ Reviews an AI product or startup idea: is it patching something today's models c
 
 **Use it when:** you're planning an AI product, an AI startup, or a roadmap, or want to know whether an idea still holds up once models get stronger.
 
+## Agents
+
+### `outside-judge` — an independent grader
+
+Models are bad at judging their own work in the same session. `outside-judge` is a subagent with its own context: it receives only the goal, the success criteria, and the finished output, never the reasoning that produced it. It runs whatever checks it can (tests, builds, timings, counts), judges each criterion with evidence, lists the gaps, and returns a verdict and a score. It can read files and run commands, but it never edits the work.
+
+`heist` and `depth` send their finished results to it automatically. You can also call it yourself, for example: "Use the outside-judge agent to grade this against the goal: the landing page loads in under 1 second on mobile."
+
 ## Install
 
 **Inside Claude Code** (type these in the chat):
@@ -58,7 +66,7 @@ claude plugin marketplace add panyuti-ai/heist-crew
 claude plugin install heist-crew@heist-crew
 ```
 
-Then start a new Claude Code session; skills load at session start. To confirm the install, run `claude plugin details heist-crew@heist-crew`. It should list 5 skills: `altitude`, `build-for-future-models`, `depth`, `heist`, `range`.
+Then start a new Claude Code session; skills load at session start. To confirm the install, run `claude plugin details heist-crew@heist-crew`. It should list 5 skills (`altitude`, `build-for-future-models`, `depth`, `heist`, `range`) and 1 agent (`outside-judge`).
 
 ## Usage
 
@@ -72,6 +80,8 @@ Then start a new Claude Code session; skills load at session start. To confirm t
   plugin.json
   marketplace.json
   icon.png          # 1024x1024, rendered from assets-src/icon.svg
+agents/
+  outside-judge.md
 assets-src/
   icon.svg
   render.html       # used to render icon.svg to PNG

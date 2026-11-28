@@ -43,6 +43,17 @@ Upgraded task: <an instruction that can be handed straight to the model>
 
 Then ask the user whether to execute the upgraded task. Start only after they agree.
 
+## After executing: send it to the outside judge
+
+When the upgraded task is done, hand the result to the `outside-judge` agent before reporting success. Give it only:
+- the goal (the upgraded task's outcome, not the original request),
+- the success criteria from the Depth step,
+- where the output is.
+
+Do not pass along your reasoning or your own opinion of the result; the judge's value is that it never saw how the work was made.
+
+Report the judge's verdict, score, and gaps to the user alongside the result. If the verdict is partial or fail, say what you would change, and ask whether to do another round.
+
 ## Judgment
 - Not every task should go to the highest level. If the access or data for the next level up is unavailable, say what is missing and make depth and range as strong as possible at the current level.
 - Top-level goals like "go make money" don't work yet. Choose the highest level an outside judge can still verify.
