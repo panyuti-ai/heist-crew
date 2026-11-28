@@ -1,6 +1,6 @@
 # heist-crew
 
-A Claude Code plugin for anyone who hands Claude real work and suspects they're under-asking. It rewrites an ordinary request into a more ambitious one (find the goal behind the goal, demand expert-grade methods, bring in a cross-disciplinary crew), then has an independent judge agent grade the result.
+For Claude Code users who want more out of every task. It turns an ordinary request into a more ambitious one, asks you before running it, then has an independent judge agent grade the result.
 
 **Install** (type these in the Claude Code chat, not a shell):
 
