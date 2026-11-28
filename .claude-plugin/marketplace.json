@@ -1,0 +1,17 @@
+{
+  "name": "heist-crew",
+  "owner": {
+    "name": "panyuti-ai"
+  },
+  "plugins": [
+    {
+      "name": "heist-crew",
+      "source": "./",
+      "description": "高度、深度、廣度、為未來模型而建：讓 AI 任務的野心跟上模型進步的速度。",
+      "version": "0.1.0"
+    }
+  ],
+  "metadata": {
+    "description": "讓 AI 任務的野心跟上模型進步速度的 skill 合集。"
+  }
+}

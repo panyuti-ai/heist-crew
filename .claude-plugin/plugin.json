@@ -1,0 +1,12 @@
+{
+  "name": "heist-crew",
+  "version": "0.1.0",
+  "description": "把「如何更有野心地使用前沿模型」變成可執行的 skill：高度（Altitude）、深度（Depth）、廣度（Range）、為未來模型而建，以及一個總指揮 heist。",
+  "author": {
+    "name": "panyuti-ai"
+  },
+  "homepage": "https://github.com/panyuti-ai/heist-crew",
+  "repository": "https://github.com/panyuti-ai/heist-crew",
+  "license": "MIT",
+  "keywords": ["ambition", "prompting", "strategy", "altitude", "depth", "range", "agents"]
+}
