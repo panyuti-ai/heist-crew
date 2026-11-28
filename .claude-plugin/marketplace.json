@@ -3,15 +3,15 @@
   "owner": {
     "name": "panyuti-ai"
   },
+  "metadata": {
+    "description": "Skills that help your ambition keep pace with how fast frontier models are improving."
+  },
   "plugins": [
     {
       "name": "heist-crew",
       "source": "./",
-      "description": "高度、深度、廣度、為未來模型而建：讓 AI 任務的野心跟上模型進步的速度。",
-      "version": "0.1.0"
+      "description": "Altitude, depth, range, and building for future models: make your AI tasks as ambitious as the models now allow.",
+      "version": "0.2.0"
     }
-  ],
-  "metadata": {
-    "description": "讓 AI 任務的野心跟上模型進步速度的 skill 合集。"
-  }
+  ]
 }

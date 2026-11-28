@@ -1,46 +1,46 @@
 ---
 name: depth
-description: 深度。把一個任務執行到頂尖專家都會想學的水準：不用「你是專家」角色扮演，改為要求使用該領域最好的人用的工具、流程與資料，並搭配五個技巧——專家工具與流程、挑戰既有認知、找出新知識、不合理的目標、外部裁判。當使用者要求「做到最好」「專家級分析」「不要 slop」「深度」，或正準備寫「你是一位資深 X」這類 prompt 時使用。
+description: Execute a task to a level even top experts would learn from. Instead of "you are an expert" role-play, require the tools, processes, and data the best people in the field use, combined with five techniques — expert tools and processes, challenge what you know, find new knowledge, unreasonable goals, and an outside judge. Use when the user asks for "the best possible", "expert-level analysis", "no slop", "depth", or is about to write a prompt like "you are a senior X".
 ---
 
-# Depth：把任務做到極致
+# Depth: execute a task extremely well
 
-把任務做到極致，代表給模型「頂尖人士會用的工具、流程與資料」，並產出連頂尖人士都能從中學到東西的結果。
+Executing a task extremely well means giving the model the tools, processes, and data the best people in the field would use, and producing results even those people would learn from.
 
-## 先避開的陷阱：角色扮演
-不要寫「你是一位優秀的資料科學家」。效果最好也只是無害，常常反而讓輸出變差：模型會開始「扮演」資料科學家，而且可能連帶在其他領域表現變差（例如變成很差的工程師）。
+## Pitfall to avoid first: role-play
+Don't write "you are an excellent data scientist". At best it does no harm; often it makes the output worse. The model starts *playing* a data scientist, and can get worse in other domains too (for example, becoming a poor engineer).
 
-你要的不是聽起來像專家，而是專家級的產出品質。
+What you want is not to sound like an expert, but expert-quality output.
 
-## 五個技巧
+## Five techniques
 
-### 1. 專家的工具與流程
-強迫模型使用該領域最好的人會用的工具與方法。你不必自己知道是哪些，分兩步：
-1. 先問：「如果我是這個領域的專家，我會用哪些工具與方法？我怎麼判斷結果好不好？」把答案印出來。
-2. 再說：「好，現在就用這些工具和方法解決這個問題。」
+### 1. Expert tools and processes
+Force the model to use the tools and methods the best people in the field use. You don't need to know what they are yourself. Do it in two steps:
+1. Ask: "If I were an expert in this field, what tools and methods would I use? How would I tell whether my results are good?" Have the answer printed out.
+2. Then say: "Good. Now use those tools and methods to solve this problem."
 
-範例：分析新創的使用者資料，不是「像資料科學家一樣分析」，而是用真正的工具建立使用者行為的統計模型。
+Example: to analyze a startup's user data, don't say "analyze it like a data scientist"; build an actual statistical model of user behavior with real tools.
 
-### 2. 挑戰你知道的事
-組織裡常有一套「為什麼事情是這樣」的內部說法（例如「流失是因為新手引導不好」）。列出這些信念，要求模型用資料證明或推翻。通常很快就會發現有些信念不成立或無法證明，這本身就是有價值的資訊。
+### 2. Challenge what you know
+Organizations carry internal lore about why things are the way they are (for example, "churn is because onboarding isn't good enough"). List those beliefs and ask the model to prove or disprove them with data. Some usually turn out to be untrue or unprovable quickly, which is valuable information in itself.
 
-### 3. 找出新知識
-既然都在證明了，就順便找新東西。給模型大量資料和一個你在乎的問題：「這是我們已知的 50 顆行星，還有沒有我們漏掉的？」模型很擅長在大量資料中比預期更早發現模式。
+### 3. Find new knowledge
+If you're already proving things, look for new ones. Give the model lots of data and a question you care about: "Here are the 50 planets we know of. Did we miss any?" Models are good at spotting patterns in large data sets earlier than you might expect.
 
-### 4. 不合理的目標
-把真正的目標放大到不合理。網頁現在 10 秒載入、你需要 5 秒——那就要求 100 毫秒，看會發生什麼。這對人也有效，對最強的模型尤其有效，因為它們的做法最有創意。
+### 4. Unreasonable goals
+Inflate your real goal until it's unreasonable. The page loads in 10 seconds and you need 5? Ask for 100 milliseconds and see what happens. This works on humans too, and especially well on the strongest models, whose approaches are the most creative.
 
-### 5. 外部裁判
-模型目前不擅長在同一個 session 裡評判自己。上面的技巧大多依賴「知道方向對不對」，所以：
-- 在開始工作前先建立外部裁判：可量測的指標、自動化測試、基準數據，或另一個獨立 session 的評審。
-- 能量測就量測（例如網頁載入時間）。難量測時，也要設計一個不在同個 session 內的評估方式。
+### 5. Outside judge
+Models are currently bad at judging their own work within the same session. Most techniques above depend on knowing whether you're heading in the right direction, so:
+- Before starting, set up an outside judge: a measurable metric, automated tests, baseline data, or a review from a separate, independent session.
+- Measure whenever you can (for example, page load time). When it's hard to measure, still design an evaluation that does not live in the same session.
 
-## 輸出
+## Output
 ```
-專家方法：<該領域頂尖人士會用的工具、方法、驗證方式>
-要挑戰的信念：<列出，並說明如何驗證>
-要找的新知識：<問題 + 資料來源>
-不合理的目標：<原目標 → 放大後的目標>
-外部裁判：<怎麼量測；由誰或什麼執行>
+Expert methods: <tools, methods, and validation the best people in the field use>
+Beliefs to challenge: <list, and how each will be tested>
+New knowledge to look for: <question + data sources>
+Unreasonable goal: <original goal → inflated goal>
+Outside judge: <how it measures; who or what runs it>
 ```
-然後依此執行，並在回報結果時附上外部裁判的數據。
+Then execute accordingly, and include the outside judge's numbers when reporting results.

@@ -1,34 +1,34 @@
 # heist-crew
 
-一個 Claude Code 外掛程式，把「如何更有野心地使用前沿模型」整理成可直接執行的 skill。
+A Claude Code plugin that turns "how to get the most out of frontier models" into skills you can run.
 
-核心想法：模型進步的速度在加快，你交給它的任務也要跟著變大。不要只叫模型把舊流程做快一點，要從三個維度把任務拉高。
+The core idea: models are improving faster every year, so the tasks you hand them need to grow too. Don't just ask a model to do your old workflow faster. Raise the task along three dimensions.
 
 ## Skills
 
-| Skill | 用途 |
+| Skill | What it does |
 | --- | --- |
-| `heist` | 總指揮。依序套用高度、深度、廣度，把一個平凡請求改寫成有野心的任務，確認後再執行。 |
-| `altitude` | 高度。往上問「為什麼」，找出目標背後的目標，選擇在哪一層執行，並列出模型對結果負責所需的存取、資料與環境。 |
-| `depth` | 深度。不用「你是專家」角色扮演，改用五個技巧：專家工具與流程、挑戰既有認知、找出新知識、不合理的目標、外部裁判。 |
-| `range` | 廣度。像搶劫電影開場一樣組團隊，請進公司裡沒有的領域，並把任務裡的名詞換成動詞。 |
-| `build-for-future-models` | 審查 AI 產品或新創點子：是在填補模型目前的缺口，還是假設模型會大幅變強、專注在人這一側。 |
+| `heist` | Orchestrator. Runs altitude, depth, and range in order, rewrites an ordinary request into an ambitious one, and executes it once you confirm. |
+| `altitude` | Asks "why?" until it finds the goal behind the goal, picks the level to work at, and lists the access, data, and environment the model needs to own the outcome. |
+| `depth` | Skips "you are an expert" role-play and uses five techniques instead: expert tools and processes, challenging what you believe, finding new knowledge, unreasonable goals, and an outside judge. |
+| `range` | Assembles a crew like the opening of a heist movie, bringing in disciplines your company doesn't have, and rewrites the nouns in a task as verbs. |
+| `build-for-future-models` | Reviews an AI product or startup idea: is it filling a gap in today's models, or betting that models will get much better and focusing on the human side? |
 
-## 安裝
+## Install
 
-在 Claude Code 中執行：
+In Claude Code:
 
 ```
 /plugin marketplace add panyuti-ai/heist-crew
 /plugin install heist-crew@heist-crew
 ```
 
-## 使用
+## Usage
 
-- 直接描述任務，Claude 會在適合時自動載入對應 skill。
-- 或明確呼叫，例如：「用 heist 幫我重新想這個任務：更新下一季的 QBR 簡報」。
+- Describe your task; Claude loads the matching skill when it fits.
+- Or call one explicitly, for example: "Use heist to rethink this task: update next quarter's QBR deck."
 
-## 結構
+## Layout
 
 ```
 .claude-plugin/
@@ -42,6 +42,6 @@ skills/
   build-for-future-models/SKILL.md
 ```
 
-## 授權
+## License
 
 MIT

@@ -1,38 +1,38 @@
 ---
 name: build-for-future-models
-description: 為未來的模型而建。審查 AI 產品、新創點子或策略，判斷它是在「填補目前模型的能力缺口」（模型一進步就消失）還是「假設模型會大幅進步、專注在人這一側」（模型越強越有價值）。當使用者在規劃 AI 產品、AI 新創、產品路線圖、評估某個 AI 點子是否站得住，或說「模型變強後這還有意義嗎」時使用。
+description: Review an AI product, startup idea, or strategy to judge whether it fills a gap in today's models (and vanishes as models improve) or assumes models will get dramatically better and focuses on the human side (and gains value as models improve). Use when the user is planning an AI product, an AI startup, or a roadmap, evaluating whether an AI idea holds up, or asks "will this still matter when models get better?"
 ---
 
-# 為未來的模型而建
+# Build for future models
 
-模型能力的進步常常讓人意外，即使它其實完全照著時程在走。例如數學：從連小學應用題都答錯（一個 8,500 題的小學數學基準只答對約三成），到幾年後能推進人類數學的前沿，大約只花了五年。寫程式也一樣：一個程式代理工具在模型還很弱時推出，當時沒什麼人看好；幾個月後新模型讓基準分數翻倍，對多數人是驚喜，對預期這條曲線的人只是準時到來。
+Model progress often surprises people even when it is right on schedule. Take math: going from failing grade-school word problems (roughly 30% on a benchmark of about 8,500 grade-school problems) to pushing the human frontier of mathematics took about five years. Coding followed the same pattern: a coding agent launched while models were still weak drew little interest; a few months later a new model doubled the benchmark score. To most people that was a surprise; to those who expected the curve, it arrived on time.
 
-## 核心判斷
+## Core judgment
 
-| 填補缺口 | 為未來而建 |
+| Filling a gap | Building for the future |
 | --- | --- |
-| 找到「模型現在做不到的事」，整個產品圍繞它 | 假設模型會持續大幅變強 |
-| 模型一進步，產品價值就被吃掉 | 模型越強，產品越有價值 |
-| 重心在補模型的不足 | 重心在人這一側：如何讓人與越來越強的模型一起做事 |
+| Find something today's models can't do and build the whole product around it | Assume models will keep getting dramatically better |
+| When models improve, the product's value gets eaten | The stronger the models, the more valuable the product |
+| Focus on patching what the model lacks | Focus on the human side: how people work with ever-stronger models |
 
-一個好的介面應該在模型變強時保持不變，只是能做的事變多。例如一個讓人跟模型協作實際工作的介面：第一版時模型做不到 3D 場景（缺空間感、多模態、對工具的理解），後來模型會了，介面不用改就能做。
+A good interface should stay the same as models get stronger; it just does more. Example: an interface for people to collaborate with a model on real work. In its first version the model couldn't build 3D scenes (no spatial awareness, weak multimodality, no understanding of the tools). Later the model could, and the interface didn't need to change.
 
-## 步驟
-1. 用一句話寫出產品或點子的核心價值。
-2. 問：如果模型下個月在這個領域強兩倍，價值變大還是變小？強十倍呢？
-3. 找出產品中「靠補模型缺口存在」的部分，標記為風險。
-4. 找出「人這一側」的問題：人如何下達工作、審查、信任、協作、接手。這些是在模型變強後仍然存在的部分。
-5. 提出調整：把重心從風險部分移到人這一側；並為「模型將能做到的事」預留位置。
+## Steps
+1. State the product's or idea's core value in one sentence.
+2. Ask: if the model were twice as good in this area next month, does the value grow or shrink? What about ten times as good?
+3. Identify the parts of the product that exist only to patch model gaps, and mark them as risks.
+4. Identify the human-side problems: how people hand off work, review, trust, collaborate, and take over. These remain after models get stronger.
+5. Propose adjustments: shift weight from the risky parts to the human side, and leave room for what models will be able to do.
 
-## 輸出
+## Output
 ```
-核心價值：<一句話>
-模型 2 倍 / 10 倍時：<價值變化>
-缺口依賴（風險）：<逐條>
-人這一側的機會：<逐條>
-建議調整：<逐條>
+Core value: <one sentence>
+At 2x / 10x model capability: <how the value changes>
+Gap dependencies (risks): <one per line>
+Human-side opportunities: <one per line>
+Recommended adjustments: <one per line>
 ```
 
-## 原則
-- 把「模型會大幅變強，而且會比我們預期得更快」放在產品思考的中心。
-- 可以對目前模型做不到的事下注，前提是你對進步的節奏有清楚的判斷。
+## Principles
+- Put "models will get dramatically better, faster than we expect" at the center of product thinking.
+- Betting on things today's models can't do is fine, as long as you have a clear read on the pace of progress.

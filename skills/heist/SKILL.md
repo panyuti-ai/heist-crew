@@ -1,49 +1,49 @@
 ---
 name: heist
-description: 總指揮。把一個平凡的 AI 請求升級成有野心的任務：依序檢查高度（目標背後的目標）、深度（專家級工具與外部裁判）、廣度（組一支跨領域團隊），最後以「這只是回家作業」的心態執行。當使用者說「幫我想得更大」「這個任務怎麼用 AI 做到最好」「我不知道該叫 Claude 做什麼」「/heist」，或交付的請求明顯只是把舊流程自動化時使用。
+description: Orchestrator that upgrades an ordinary AI request into an ambitious task. Checks altitude (the goal behind the goal), depth (expert-grade tools and an outside judge), and range (a cross-disciplinary crew), then executes with a "this is just homework" mindset. Use when the user says "think bigger", "how do I get the most out of AI for this", "I don't know what to ask Claude", "/heist", or when a request is clearly just automating an old workflow.
 ---
 
-# Heist：讓野心跟上模型的速度
+# Heist: make your ambition keep pace with the models
 
-模型進步的速度在加快，但多數人的請求還停在「法國的首都是哪裡」。這個 skill 的工作是：在動手前，先把請求的野心拉高一級，再執行。
+Models are improving faster and faster, but most requests are still stuck at "what is the capital of France?". This skill's job is to raise the ambition of a request by one level before doing it.
 
-速度（同樣的事做得更快）是第一個維度，但它不需要提醒，這裡不處理。以下三個維度才是重點。
+Speed (doing the same thing faster) is the first dimension, but it needs no reminder, so it is not covered here. The three dimensions below are what matter.
 
-## 流程
+## Process
 
-收到任務後，依序做完下面四步。每一步都用一兩句話寫出結論給使用者看，不要長篇大論。
+When you receive a task, work through the four steps below in order. Write each step's conclusion for the user in one or two sentences; keep it short.
 
-### 1. 高度（Altitude）—— 套用 `altitude` skill
-- 問「為什麼要做這件事？」至少往上問兩層。
-- 判斷：直接完成原任務，還是往上爬一層、直接處理那個結果，哪個槓桿更大？
-- 若往上爬，列出模型需要哪些「能力」（存取、資料、環境、權限）才能對結果負責。
+### 1. Altitude — apply the `altitude` skill
+- Ask "why are we doing this?" at least two levels up.
+- Decide: is there more leverage in completing the original task, or in climbing a level and working on that outcome directly?
+- If you climb, list the capabilities (access, data, environment, permissions) the model needs to own the outcome.
 
-### 2. 深度（Depth）—— 套用 `depth` skill
-- 不要寫「你是頂尖的 X 專家」。改成：列出該領域最好的人會用的工具、方法、驗證方式，並要求照做。
-- 從五個技巧中挑適用的：專家工具與流程、挑戰既有認知、找出新知識、不合理的目標、外部裁判。
-- 至少要有一個外部裁判（可量測的指標、測試、另一個 session 的評審）。
+### 2. Depth — apply the `depth` skill
+- Do not write "you are a world-class X expert". Instead, list the tools, methods, and validation the best people in the field would use, and require them.
+- Pick whichever of the five techniques apply: expert tools and processes, challenge what you know, find new knowledge, unreasonable goals, outside judge.
+- Always include at least one outside judge (a measurable metric, a test, or a review from a separate session).
 
-### 3. 廣度（Range）—— 套用 `range` skill
-- 像搶劫電影開場那樣組團隊：這個問題除了眼前的職稱，還能請進哪些領域？
-- 把任務描述裡的名詞換成動詞（「做一份簡報」→「說服時間很少的忙碌決策者」）。
+### 3. Range — apply the `range` skill
+- Assemble a crew like the opening of a heist movie: beyond the job titles in front of you, which disciplines could this problem bring in?
+- Replace the nouns in the task with verbs ("make a deck" → "convince busy decision-makers with little time").
 
-### 4. 回家作業心態
-- 人類學過什麼叫「不可能」，模型沒有。把看似不可能的目標，當成一份理所當然要完成的作業交出去。
-- 執行時不要先替模型設限；先試，再根據外部裁判的結果調整。
+### 4. Homework mindset
+- Humans have learned what "impossible" means; models have not. Hand over a seemingly impossible goal as if it were ordinary homework that obviously gets done.
+- Do not pre-limit the model. Try first, then adjust based on the outside judge's results.
 
-## 輸出格式
+## Output format
 
 ```
-原請求：<一句話>
-高度：<目標背後的目標；決定在哪一層執行；需要補的能力>
-深度：<採用的專家方法；外部裁判是什麼>
-廣度：<請進的領域；名詞→動詞改寫>
-升級後的任務：<一段可直接交給模型執行的指令>
+Original request: <one sentence>
+Altitude: <goal behind the goal; chosen level; capabilities to add>
+Depth: <expert methods used; what the outside judge is>
+Range: <disciplines brought in; noun → verb rewrite>
+Upgraded task: <an instruction that can be handed straight to the model>
 ```
 
-接著問使用者要不要照「升級後的任務」執行。使用者同意後才開始做。
+Then ask the user whether to execute the upgraded task. Start only after they agree.
 
-## 判斷原則
-- 不是每個任務都要拉到最高層。若往上一層所需的存取或資料拿不到，就說明缺什麼，並在目前這層把深度與廣度做足。
-- 「叫模型去賺錢」這種最高層目標目前還做不到；選擇能被外部裁判驗證的最高一層。
-- 這套方法不限於 Claude，任何前沿模型都適用。
+## Judgment
+- Not every task should go to the highest level. If the access or data for the next level up is unavailable, say what is missing and make depth and range as strong as possible at the current level.
+- Top-level goals like "go make money" don't work yet. Choose the highest level an outside judge can still verify.
+- This method is not specific to Claude; it applies to any frontier model.

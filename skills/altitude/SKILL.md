@@ -1,55 +1,55 @@
 ---
 name: altitude
-description: 高度。找出任務背後的目標，判斷是否該往上爬一層、讓模型直接對結果負責，而不是一件一件處理任務；並列出模型需要哪些存取、資料與環境才做得到。當使用者要 AI 重複做同一類事（修一個又一個 bug、每季更新簡報、逐份處理報告），或說「目標背後的目標」「altitude」「怎麼讓 AI 負責整個結果」時使用。
+description: Find the goal behind a task and decide whether to climb a level so the model owns the outcome instead of handling tasks one by one; list the access, data, and environment the model needs to do that. Use when the user has AI doing the same kind of thing repeatedly (fixing bug after bug, updating a deck every quarter, processing reports one at a time), or says "goal behind the goal", "altitude", or "how do I make AI own the whole outcome".
 ---
 
-# Altitude：考慮目標背後的目標
+# Altitude: consider the goal behind the goal
 
-你交給模型的每個任務，其實都是「你對如何達成某個結果的最佳猜測」。模型會忠實執行這個猜測，但猜測本身可能不是最好的路。
+Every task you hand a model is really your best guess at how to achieve some outcome. The model will faithfully execute that guess, but the guess itself may not be the best path.
 
-## 步驟
+## Steps
 
-### 1. 往上問「為什麼」
-對原任務連續問「為什麼要做這件事？接下來希望發生什麼？」，寫成一條階梯。範例：
+### 1. Ask "why?" upward
+Keep asking "why are we doing this? What do we hope happens next?" and write the answers as a ladder. Example:
 
-| 層級 | 目標 |
+| Level | Goal |
 | --- | --- |
-| 0 | 更新季度業務檢討（QBR）簡報 |
-| 1 | 搞清楚上一季什麼變了、為什麼變 |
-| 2 | 開一場能做出有意義決策的會議 |
-| 3 | 把錢、資源、人分配到問題與機會上，讓公司賺更多 |
+| 0 | Update the quarterly business review (QBR) deck |
+| 1 | Figure out what changed last quarter and why |
+| 2 | Set up a meeting where we can make meaningful decisions |
+| 3 | Allocate money, resources, and people to problems and opportunities so the business makes more money |
 
-到第 3 層時，給模型足夠的資料，它往往能做出比「人盯著 PowerPoint 數字」更好的分析方法。
+At level 3, given enough data, a model can often build a better method than humans laboring over numbers in a PowerPoint.
 
-### 2. 選執行的層級
-對每一層評估：
-- 模型在這一層能被驗證嗎？（有沒有外部裁判可以判斷它做得好不好）
-- 模型需要的存取、資料、環境，我拿得到嗎？
-- 往上一層的產出，是否比原任務的產出好很多？
+### 2. Choose the level to work at
+For each level, assess:
+- Can the model's work at this level be verified? (Is there an outside judge that can tell whether it did well?)
+- Can I provide the access, data, and environment the model needs?
+- Is the output at the higher level much better than the output of the original task?
 
-選「可驗證且拿得到所需能力」的最高層。拿不到的話，明講缺什麼。
+Choose the highest level that is verifiable and whose capabilities you can provide. If you can't provide them, say exactly what is missing.
 
-### 3. 把工作從「給任務」轉成「給能力」
-往上爬不是只改一句 prompt，而是真正的工作。想像自己是模型：要對這個結果負責，我需要什麼？
+### 3. Shift from giving tasks to giving capabilities
+Climbing is not just rewording a prompt; it is real work. Imagine you are the model: to own this outcome, what would I need?
 
-範例：從「這是一份當機報告，幫我修」改成「讓 App 保持不當機」。為此模型需要：
-- 一台可以操作的電腦
-- 所有當機報告的存取權
-- 在 Windows、macOS、Linux 上執行程式的能力
+Example: change "here is a crash report, help me fix it" to "keep the app crash-free". To do that, the model needs:
+- A computer it can operate
+- Access to every crash report
+- The ability to run things on Windows, macOS, and Linux
 
-人的時間應該花在這裡：補齊模型的能力，讓它能對結果負責。
+This is where human time should go: giving the model the capabilities to own the outcome.
 
-### 4. 小步試探
-不確定時，就從目前的層級往上試一層，看結果。多數人會驚訝結果比預期好。
+### 4. Probe in small steps
+When unsure, try one level above where you are and see what happens. Most people are surprised that the results beat their expectations.
 
-## 輸出
+## Output
 ```
-階梯：<0 → 1 → 2 → 3>
-選定層級：<哪一層，為什麼>
-模型需要的能力：<存取、資料、環境、權限，逐條列出>
-缺口：<拿不到的能力；若有，退回哪一層>
-新的指令：<交給模型的結果導向指令>
+Ladder: <0 → 1 → 2 → 3>
+Chosen level: <which level, and why>
+Capabilities the model needs: <access, data, environment, permissions, one per line>
+Gaps: <capabilities you can't provide; if any, which level to fall back to>
+New instruction: <the outcome-oriented instruction for the model>
 ```
 
-## 限制
-- 「去賺錢」這種最頂層目標目前還不可行；但模型每個月都在進步，定期重試往上一層。
+## Limits
+- The very top goal ("go make money") is not feasible yet. But models improve every month, so retry one level higher regularly.

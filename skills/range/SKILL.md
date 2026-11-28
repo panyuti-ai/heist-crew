@@ -1,44 +1,44 @@
 ---
 name: range
-description: 廣度，也就是組一支搶劫團隊。為一個問題請進盡可能多的領域專長（包含公司裡沒有的職能），並用「把名詞換成動詞」的改寫，讓模型自動帶入更廣的領域知識。當使用者的任務只用到眼前幾個職稱（工程師、PM、資料科學家）、說「組一個 crew」「跨領域」「range」「還有什麼角度」時使用。
+description: Assemble a heist crew. Bring as many disciplines as possible to a problem (including ones your company doesn't have), and rewrite the task's nouns as verbs so the model draws on wider domain knowledge. Use when a task only uses the job titles in front of you (engineer, PM, data scientist), or the user says "assemble a crew", "cross-disciplinary", "range", or "what other angles are there".
 ---
 
-# Range：組一支搶劫團隊
+# Range: assemble a heist crew
 
-搶劫電影的前 30 分鐘都在組團隊：一個騙子、一個開保險箱的、一個駕駛。從來不會是「找五個很會開保險箱的人」。
+The first 30 minutes of a heist movie are spent assembling the crew: a con artist, a safecracker, a driver. It's never "we need five people who are really good at cracking safes".
 
-有了 AI，你能為一個問題帶進的領域專長，遠多於公司裡現有的人。多數人只用眼前的職稱思考：「我們有資料科學家、PM、工程師，所以我的 agent 也跑這三個角色。」它應該也是動態設計師、合成師、說故事的人，以及其他你公司裡沒有的領域。價值多半出現在這裡。
+With AI, you can bring far more domain expertise to a problem than your company currently has. Most people think only in the roles in front of them: "We have a data scientist, a PM, and an engineer, so my agent runs as those three." It should also run as a motion designer, a compositor, a storyteller, and other disciplines you don't have in-house. That's where much of the value is.
 
-## 步驟
+## Steps
 
-### 1. 列出現有的團隊
-寫下這個任務目前預設會用到的職能。
+### 1. List the current crew
+Write down the roles this task uses by default.
 
-### 2. 招募缺席的成員
-問：如果要把這件事做到驚人，還有哪些領域會出手？至少再找三個公司裡沒有、但跟問題相關的領域，每個寫一句它能貢獻什麼。範例（季度簡報）：
-- 說故事的人：決定敘事弧線與高潮
-- 動態設計師：用動畫幫助理解，而不是裝飾
-- 認知心理學家：控制每頁資訊量，配合忙碌讀者的注意力
-- 談判者：預先處理反對意見
+### 2. Recruit the missing members
+Ask: to make this outstanding, which other disciplines would weigh in? Find at least three disciplines your company doesn't have but that are relevant, with one sentence each on what they contribute. Example (quarterly deck):
+- Storyteller: shapes the narrative arc and the climax
+- Motion designer: uses animation to aid understanding, not decoration
+- Cognitive psychologist: limits information per slide to fit a busy reader's attention
+- Negotiator: addresses objections before they're raised
 
-注意：招募的是「該領域的工具、方法、品質標準」，不是角色扮演（見 `depth` skill）。
+Note: you're recruiting each discipline's tools, methods, and quality bar, not role-play (see the `depth` skill).
 
-### 3. 把名詞換成動詞
-把任務描述中的名詞（產出物）改寫成動詞（它要達成的作用）。這會讓模型自動考慮更廣的資訊與領域。
+### 3. Replace nouns with verbs
+Rewrite the nouns in the task (the deliverable) as verbs (what it must accomplish). This makes the model consider a wider range of information and disciplines on its own.
 
-| 名詞 | 動詞 |
+| Noun | Verb |
 | --- | --- |
-| 做一份簡報 | 說服時間很少的忙碌決策者接受某個問題與解法 |
-| 寫一份文件 | 讓新人在一小時內能獨立上手 |
-| 做一個登陸頁 | 讓陌生訪客在五秒內明白價值並願意試用 |
+| Make a deck | Convince busy decision-makers with little time of a problem and its solution |
+| Write a doc | Get a new hire working independently within an hour |
+| Build a landing page | Make a stranger understand the value and want to try it within five seconds |
 
-### 4. 整合
-把各領域的貢獻整合進同一個計畫或指令，而不是各自產出一份。
+### 4. Integrate
+Merge every discipline's contribution into one plan or instruction, rather than producing separate outputs.
 
-## 輸出
+## Output
 ```
-現有團隊：<職能列表>
-新成員：<領域 — 貢獻>
-名詞→動詞：<原描述 → 改寫>
-整合後的指令：<一段可直接執行的指令>
+Current crew: <roles>
+New members: <discipline — contribution>
+Noun → verb: <original description → rewrite>
+Integrated instruction: <an instruction ready to execute>
 ```

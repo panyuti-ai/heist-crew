@@ -1,7 +1,7 @@
 {
   "name": "heist-crew",
-  "version": "0.1.0",
-  "description": "把「如何更有野心地使用前沿模型」變成可執行的 skill：高度（Altitude）、深度（Depth）、廣度（Range）、為未來模型而建，以及一個總指揮 heist。",
+  "version": "0.2.0",
+  "description": "Skills for using frontier models more ambitiously: altitude, depth, range, building for future models, and a heist orchestrator that ties them together.",
   "author": {
     "name": "panyuti-ai"
   },
