@@ -34,6 +34,10 @@ In Claude Code:
 .claude-plugin/
   plugin.json
   marketplace.json
+  icon.png          # 1024x1024, rendered from assets-src/icon.svg
+assets-src/
+  icon.svg
+  render.html       # used to render icon.svg to PNG
 skills/
   heist/SKILL.md
   altitude/SKILL.md

@@ -8,5 +8,14 @@
   "homepage": "https://github.com/panyuti-ai/heist-crew",
   "repository": "https://github.com/panyuti-ai/heist-crew",
   "license": "MIT",
-  "keywords": ["ambition", "prompting", "strategy", "altitude", "depth", "range", "agents"]
+  "keywords": [
+    "ambition",
+    "prompting",
+    "strategy",
+    "altitude",
+    "depth",
+    "range",
+    "agents"
+  ],
+  "icon": ".claude-plugin/icon.png"
 }
