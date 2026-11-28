@@ -51,7 +51,7 @@ First, ask the user which model the judge should run on. Offer these choices:
 - **Same as this conversation** (the default): the judge is as strong as the model that did the work.
 - **Opus**, **Sonnet**, **Haiku**, or another model they name: a different model is more likely to catch blind spots the working model shares with itself.
 
-Use your environment's question tool if it has one; otherwise ask in one short message and wait for the answer. Then spawn the judge with that choice as the subagent's model (omit the model override for "same as this conversation"). Skip the question if the user already named a judge model for this task, and reuse their answer for later judging rounds of the same task.
+Use your environment's question tool if it has one; otherwise ask in one short message and wait for the answer. Then spawn the judge with that choice as the subagent's model (omit the model override for "same as this conversation"). Skip the question if the user already named a judge model for this task, and reuse their answer for later judging rounds of the same task. If the judge fails to start on the chosen model, report the error to the user and stop.
 
 Give the judge only:
 - the goal (the upgraded task's outcome, not the original request),
