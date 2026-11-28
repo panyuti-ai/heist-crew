@@ -1,6 +1,13 @@
 # heist-crew
 
-A Claude Code plugin that turns "how to get the most out of frontier models" into skills you can run.
+Make your AI tasks as ambitious as frontier models now allow. A Claude Code plugin with five skills and an outside-judge agent that grades the result.
+
+```
+/plugin marketplace add panyuti-ai/heist-crew
+/plugin install heist-crew@heist-crew
+```
+
+Then start a new session and type `/think-bigger` with any task. Terminal and AI-agent install steps are under [Install](#install).
 
 The core idea: models are improving faster every year, so the tasks you hand them need to grow too. Don't just ask a model to do your old workflow faster. Raise the task along three dimensions: altitude, depth, and range.
 
