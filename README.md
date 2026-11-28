@@ -2,17 +2,45 @@
 
 A Claude Code plugin that turns "how to get the most out of frontier models" into skills you can run.
 
-The core idea: models are improving faster every year, so the tasks you hand them need to grow too. Don't just ask a model to do your old workflow faster. Raise the task along three dimensions.
+The core idea: models are improving faster every year, so the tasks you hand them need to grow too. Don't just ask a model to do your old workflow faster. Raise the task along three dimensions: altitude, depth, and range.
 
 ## Skills
 
-| Skill | What it does |
-| --- | --- |
-| `heist` | Orchestrator. Runs altitude, depth, and range in order, rewrites an ordinary request into an ambitious one, and executes it once you confirm. |
-| `altitude` | Asks "why?" until it finds the goal behind the goal, picks the level to work at, and lists the access, data, and environment the model needs to own the outcome. |
-| `depth` | Skips "you are an expert" role-play and uses five techniques instead: expert tools and processes, challenging what you believe, finding new knowledge, unreasonable goals, and an outside judge. |
-| `range` | Assembles a crew like the opening of a heist movie, bringing in disciplines your company doesn't have, and rewrites the nouns in a task as verbs. |
-| `build-for-future-models` | Reviews an AI product or startup idea: is it filling a gap in today's models, or betting that models will get much better and focusing on the human side? |
+### 1. `heist` — the orchestrator
+
+Ties the three dimensions into one flow. Give it an ordinary request and it checks altitude, depth, and range in order, rewrites the request into a more ambitious task, shows you the result, and only starts executing once you agree.
+
+**Use it when:** you're not sure what to ask AI for, or you suspect you're just asking it to run an old workflow faster.
+
+### 2. `altitude` — the goal behind the goal
+
+Keeps asking "why are we doing this?" until it finds the goal behind the goal, then decides which level to hand to the model. For example, instead of feeding it one crash report at a time, tell it to "keep the app crash-free", and list the permissions, data, and environment it needs to actually do that.
+
+**Use it when:** you keep asking AI to do the same kind of thing over and over, such as fixing bug after bug or updating the same deck every quarter.
+
+### 3. `depth` — expert-grade execution
+
+Gets the task done at an expert level. It skips "you are a senior expert" role-play, which often makes output worse, and uses five techniques instead:
+
+- Use the tools and methods top experts actually use
+- Test the beliefs your team takes for granted against data
+- Find new discoveries in large data sets
+- Push the goal to an unreasonable level, such as asking for a 100 ms load time when the page takes 10 seconds
+- Set up an outside judge to evaluate the result, because models are bad at judging their own work
+
+**Use it when:** you want high-quality analysis or results, not something that merely gets the task off your plate.
+
+### 4. `range` — assemble the crew
+
+Assembles a crew like the opening of a heist movie, bringing disciplines your company doesn't have to your problem, such as a storyteller, a motion designer, or a cognitive psychologist. It also rewrites the nouns in a task as verbs, for example turning "make a deck" into "convince decision-makers who have very little time", so the model draws on knowledge from more fields on its own.
+
+**Use it when:** a task only uses the job titles in front of you, such as engineer, PM, or data scientist, and you want other angles.
+
+### 5. `build-for-future-models` — bet on the curve
+
+Reviews an AI product or startup idea: is it patching something today's models can't do (and losing value as models improve), or assuming models will get dramatically better and focusing on how people work with them (and gaining value as models improve)? It asks "if models were 2x or 10x better, would this product's value grow or shrink?" and then suggests adjustments.
+
+**Use it when:** you're planning an AI product, an AI startup, or a roadmap, or want to know whether an idea still holds up once models get stronger.
 
 ## Install
 
@@ -25,8 +53,8 @@ In Claude Code:
 
 ## Usage
 
-- Describe your task; Claude loads the matching skill when it fits.
-- Or call one explicitly, for example: "Use heist to rethink this task: update next quarter's QBR deck."
+- After installing, just describe your task. Claude loads the matching skill when it fits.
+- Or name one explicitly, for example: "Use heist to rethink this task: update next quarter's QBR deck."
 
 ## Layout
 
