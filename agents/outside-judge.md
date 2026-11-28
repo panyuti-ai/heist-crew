@@ -1,6 +1,6 @@
 ---
 name: outside-judge
-description: Independent judge that scores finished work against its goal and success criteria from a fresh context, without seeing how the work was produced. Use after executing a task from the heist or depth skills, or any time work needs an evaluation that does not live in the session that made it. Give it the goal, the success criteria, and where the output is; do not give it your reasoning or your own opinion of the result.
+description: Independent judge that scores finished work against its goal and success criteria from a fresh context, without seeing how the work was produced. Use after executing a task from the think-bigger or depth skills, or any time work needs an evaluation that does not live in the session that made it. Give it the goal, the success criteria, and where the output is; do not give it your reasoning or your own opinion of the result.
 tools: Read, Grep, Glob, Bash
 ---
 

@@ -11,7 +11,7 @@
       "name": "heist-crew",
       "source": "./",
       "description": "Altitude, depth, range, and building for future models: make your AI tasks as ambitious as the models now allow.",
-      "version": "0.3.2"
+      "version": "0.4.0"
     }
   ]
 }

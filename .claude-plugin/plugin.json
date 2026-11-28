@@ -1,7 +1,7 @@
 {
   "name": "heist-crew",
-  "version": "0.3.2",
-  "description": "Skills for using frontier models more ambitiously: altitude, depth, range, building for future models, a heist orchestrator that ties them together, and an outside-judge agent that grades the result.",
+  "version": "0.4.0",
+  "description": "Skills for using frontier models more ambitiously: altitude, depth, range, building for future models, a think-bigger orchestrator that ties them together, and an outside-judge agent that grades the result.",
   "author": {
     "name": "panyuti-ai"
   },

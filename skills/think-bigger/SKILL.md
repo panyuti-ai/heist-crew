@@ -1,9 +1,9 @@
 ---
-name: heist
-description: Orchestrator that upgrades an ordinary AI request into an ambitious task. Checks altitude (the goal behind the goal), depth (expert-grade tools and an outside judge), and range (a cross-disciplinary crew), then executes with a "this is just homework" mindset. Use when the user says "think bigger", "how do I get the most out of AI for this", "I don't know what to ask Claude", "/heist", or when a request is clearly just automating an old workflow.
+name: think-bigger
+description: Orchestrator that upgrades an ordinary AI request into an ambitious task. Checks altitude (the goal behind the goal), depth (expert-grade tools and an outside judge), and range (a cross-disciplinary crew), then executes with a "this is just homework" mindset. Use when the user says "think bigger", "how do I get the most out of AI for this", "I don't know what to ask Claude", "/think-bigger", or when a request is clearly just automating an old workflow.
 ---
 
-# Heist: make your ambition keep pace with the models
+# Think bigger: make your ambition keep pace with the models
 
 Models are improving faster and faster, but most requests are still stuck at "what is the capital of France?". This skill's job is to raise the ambition of a request by one level before doing it.
 

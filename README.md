@@ -6,7 +6,7 @@ The core idea: models are improving faster every year, so the tasks you hand the
 
 ## Skills
 
-### 1. `heist` — the orchestrator
+### 1. `think-bigger` — the orchestrator
 
 Ties the three dimensions into one flow. Give it an ordinary request and it checks altitude, depth, and range in order, rewrites the request into a more ambitious task, shows you the result, and only starts executing once you agree.
 
@@ -48,7 +48,7 @@ Reviews an AI product or startup idea: is it patching something today's models c
 
 Models are bad at judging their own work in the same session. `outside-judge` is a subagent with its own context: it receives only the goal, the success criteria, and the finished output, never the reasoning that produced it. It runs whatever checks it can (tests, builds, timings, counts), judges each criterion with evidence, lists the gaps, and returns a verdict and a score. It can read files and run commands, but it never edits the work.
 
-`heist` and `depth` send their finished results to it automatically. Before they do, they ask which model the judge should run on: the same model as your conversation (the default), or a different one such as Opus, Sonnet, or Haiku for a second opinion that doesn't share the working model's blind spots. You can also call it yourself, for example: "Use the outside-judge agent to grade this against the goal: the landing page loads in under 1 second on mobile."
+`think-bigger` and `depth` send their finished results to it automatically. Before they do, they ask which model the judge should run on: the same model as your conversation (the default), or a different one such as Opus, Sonnet, or Haiku for a second opinion that doesn't share the working model's blind spots. You can also call it yourself, for example: "Use the outside-judge agent to grade this against the goal: the landing page loads in under 1 second on mobile."
 
 ## Install
 
@@ -66,12 +66,12 @@ claude plugin marketplace add panyuti-ai/heist-crew
 claude plugin install heist-crew@heist-crew
 ```
 
-Then start a new Claude Code session; skills load at session start. To confirm the install, run `claude plugin details heist-crew@heist-crew`. It should list 5 skills (`altitude`, `build-for-future-models`, `depth`, `heist`, `range`) and 1 agent (`outside-judge`).
+Then start a new Claude Code session; skills load at session start. To confirm the install, run `claude plugin details heist-crew@heist-crew`. It should list 5 skills (`altitude`, `build-for-future-models`, `depth`, `range`, `think-bigger`) and 1 agent (`outside-judge`).
 
 ## Usage
 
 - After installing, just describe your task. Claude loads the matching skill when it fits.
-- Or name one explicitly, for example: "Use heist to rethink this task: update next quarter's QBR deck."
+- Or name one explicitly, for example: "Use think-bigger to rethink this task: update next quarter's QBR deck."
 
 ## Layout
 
@@ -86,7 +86,7 @@ assets-src/
   icon.svg
   render.html       # used to render icon.svg to PNG
 skills/
-  heist/SKILL.md
+  think-bigger/SKILL.md
   altitude/SKILL.md
   depth/SKILL.md
   range/SKILL.md
