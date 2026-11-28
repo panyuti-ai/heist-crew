@@ -44,12 +44,21 @@ Reviews an AI product or startup idea: is it patching something today's models c
 
 ## Install
 
-In Claude Code:
+**Inside Claude Code** (type these in the chat):
 
 ```
 /plugin marketplace add panyuti-ai/heist-crew
 /plugin install heist-crew@heist-crew
 ```
+
+**From a terminal, or if you're an AI agent installing this for a user**, run:
+
+```sh
+claude plugin marketplace add panyuti-ai/heist-crew
+claude plugin install heist-crew@heist-crew
+```
+
+Then start a new Claude Code session; skills load at session start. To confirm the install, run `claude plugin details heist-crew@heist-crew`. It should list 5 skills: `altitude`, `build-for-future-models`, `depth`, `heist`, `range`.
 
 ## Usage
 
